@@ -1,0 +1,53 @@
+# Секреты, ключи подписи и локальные конфиги
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+secrets/
+keystore/
+
+# Сборки и артефакты (APK публикуются только в GitHub Releases)
+*.apk
+*.aab
+*.apks
+*.idsig
+dist/
+build/
+out/
+
+# Исходный код (репозиторий строго для документации и релизов)
+app/
+src/
+gradle/
+llama/
+*.kt
+*.kts
+*.java
+*.cpp
+*.c
+*.h
+*.rs
+*.xml
+build.gradle
+build.gradle.kts
+settings.gradle
+settings.gradle.kts
+gradle.properties
+gradlew
+gradlew.bat
+proguard-rules.pro
+
+# IDE и системные файлы
+.idea/
+.gradle/
+.kotlin/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
